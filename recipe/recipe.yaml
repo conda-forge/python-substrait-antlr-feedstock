@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.110.0"
+  version: "0.111.0"
 
 package:
   name: python-substrait-antlr
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/s/substrait-antlr/substrait_antlr-${{ version }}.tar.gz
-  sha256: 1c29b63134906a1a5592b4a46e3f75262991678ccc9c8b3f0f9dfafb3eadbb72
+  sha256: dd70c088b5e5eccae0c4daac39ef892a79182754c11690cfa08b1a50085b4e70
 
 build:
   number: 0
